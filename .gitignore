@@ -211,6 +211,19 @@ tempCodeRunnerFile.py
 # Ruff stuff:
 .ruff_cache/
 
+# Node.js
+node_modules/
+.next/
+.test-build/
+out/
+coverage/
+npm-debug.log*
+*.tsbuildinfo
+
+# Local database configuration
+.env.*
+!.env.example
+
 # PyPI configuration file
 .pypirc
 
