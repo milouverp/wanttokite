@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# wanttokite
+!apps/web/src/lib/
+!.env.example
+node_modules/
